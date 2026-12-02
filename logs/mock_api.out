@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/mnt/data/b1_lab/src/mock_chaos_api.py", line 131, in <module>
+    main()
+    ~~~~^^
+  File "/mnt/data/b1_lab/src/mock_chaos_api.py", line 120, in main
+    server = ThreadingHTTPServer((args.host, args.port), ChaosAPIHandler)
+  File "/usr/lib/python3.13/socketserver.py", line 457, in __init__
+    self.server_bind()
+    ~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/lib/python3.13/socketserver.py", line 478, in server_bind
+    self.socket.bind(self.server_address)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 98] Address already in use

@@ -1,0 +1,23 @@
+[
+  {
+    "source_file": "raw_telemetry.csv",
+    "rows_read": 500,
+    "rows_inserted": 482,
+    "rows_quarantined": 18,
+    "rejection_rate": 0.036
+  },
+  {
+    "source_file": "daemon_burst.csv",
+    "rows_read": 200,
+    "rows_inserted": 194,
+    "rows_quarantined": 6,
+    "rejection_rate": 0.03
+  },
+  {
+    "source_file": "harvested_api.json",
+    "rows_read": 100,
+    "rows_inserted": 91,
+    "rows_quarantined": 9,
+    "rejection_rate": 0.09
+  }
+]

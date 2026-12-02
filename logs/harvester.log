@@ -1,0 +1,39 @@
+2026-12-02 08:41:06,492 WARNING 503 retry 1/4 after 0.52s
+2026-12-02 08:41:07,016 WARNING 429; sleeping exactly 2.0 seconds
+2026-12-02 08:41:09,019 INFO page=1 records=25 total=25
+2026-12-02 08:41:09,020 WARNING 503 retry 1/4 after 0.54s
+2026-12-02 08:41:09,566 WARNING 429; sleeping exactly 2.0 seconds
+2026-12-02 08:41:11,568 INFO page=2 records=25 total=50
+2026-12-02 08:41:11,569 INFO page=3 records=25 total=75
+2026-12-02 08:41:11,570 WARNING 429; sleeping exactly 2.0 seconds
+2026-12-02 08:41:13,572 WARNING 503 retry 1/4 after 0.55s
+2026-12-02 08:41:14,126 WARNING 503 retry 2/4 after 1.23s
+2026-12-02 08:41:15,358 WARNING 429; sleeping exactly 2.0 seconds
+2026-12-02 08:41:17,361 ERROR status=200 headers={'Server': 'BaseHTTP/0.6 Python/3.13.5', 'Date': 'Wed, 02 Dec 2026 08:41:17 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '60'} page=4 parse_error=Expecting value: line 1 column 61 (char 60) raw_offset=60 raw=b'{"page": 4, "events": [{"event_id": "EVT-1076", "corrupt": ['
+2026-12-02 08:41:17,363 INFO page=4 records=25 total=100
+2026-12-02 08:41:17,365 WARNING 429; sleeping exactly 2.0 seconds
+2026-12-02 08:41:19,367 INFO SUCCESS events=100 pages=4
+2026-12-02 08:54:13,537 INFO page=1 records=25 total=25
+2026-12-02 08:54:13,538 WARNING 429; sleeping exactly 2.0 seconds
+2026-12-02 08:54:15,545 INFO page=2 records=25 total=50
+2026-12-02 08:54:15,546 WARNING 503 retry 1/4 after 0.70s
+2026-12-02 08:54:16,252 WARNING 429; sleeping exactly 2.0 seconds
+2026-12-02 08:54:18,260 INFO page=3 records=25 total=75
+2026-12-02 08:54:18,261 ERROR status=200 headers={'Server': 'BaseHTTP/0.6 Python/3.13.5', 'Date': 'Wed, 02 Dec 2026 08:54:18 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '60'} page=4 parse_error=Expecting value: line 1 column 61 (char 60) raw_offset=60 raw=b'{"page": 4, "events": [{"event_id": "EVT-1076", "corrupt": ['
+2026-12-02 08:54:18,262 WARNING 429; sleeping exactly 2.0 seconds
+2026-12-02 08:54:20,272 INFO page=4 records=25 total=100
+2026-12-02 08:54:20,273 WARNING 503 retry 1/4 after 0.75s
+2026-12-02 08:54:21,058 WARNING 429; sleeping exactly 2.0 seconds
+2026-12-02 08:54:23,094 INFO SUCCESS events=100 pages=4
+2026-12-02 08:54:53,921 INFO page=1 records=25 total=25
+2026-12-02 08:54:53,923 WARNING 429; sleeping exactly 2.0 seconds
+2026-12-02 08:54:55,930 WARNING 503 retry 1/4 after 0.62s
+2026-12-02 08:54:56,554 WARNING 503 retry 2/4 after 1.09s
+2026-12-02 08:54:57,651 WARNING 429; sleeping exactly 2.0 seconds
+2026-12-02 08:54:59,664 INFO page=2 records=25 total=50
+2026-12-02 08:54:59,665 INFO page=3 records=25 total=75
+2026-12-02 08:54:59,666 WARNING 429; sleeping exactly 2.0 seconds
+2026-12-02 08:55:01,672 ERROR status=200 headers={'Server': 'BaseHTTP/0.6 Python/3.13.5', 'Date': 'Wed, 02 Dec 2026 08:55:01 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '60'} page=4 parse_error=Expecting value: line 1 column 61 (char 60) raw_offset=60 raw=b'{"page": 4, "events": [{"event_id": "EVT-1076", "corrupt": ['
+2026-12-02 08:55:01,673 INFO page=4 records=25 total=100
+2026-12-02 08:55:01,674 WARNING 429; sleeping exactly 2.0 seconds
+2026-12-02 08:55:03,689 INFO SUCCESS events=100 pages=4
